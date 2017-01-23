@@ -7,9 +7,9 @@ Utility  部分通用第三方框架
 Config 一些开发便利宏和SDK的Key 以及项目功能开关定义
 Root 项目通用根类（UITabbarController、UINavigationController）
 Modules 以模块进行划分
-	Common 通用视图、网络请求封装、分类等
+        Common 通用视图、网络请求封装、分类等
 	Login 登录
-	User 此部分将会抽取到个人中心
+        User 此部分将会抽取到个人中心
 	PersonalCenter 个人中心
 	Square 广场
 	Chat IM相关
