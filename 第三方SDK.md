@@ -4,7 +4,7 @@
 
 -  RongIMLib：即时通讯使用了融云提供的RongIMLib，作为本项目的IM解决方案
 
-其他使用的第三方
+其他第三方
 -  SDWebImage
 -  AFNetworking
 -  Masonry
